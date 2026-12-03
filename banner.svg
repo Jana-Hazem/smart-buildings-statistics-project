@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Smart Buildings Statistics Project banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0F172A"/>
+      <stop offset="0.5" stop-color="#312E81"/>
+      <stop offset="1" stop-color="#0F766E"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#14B8A6"/>
+      <stop offset="0.5" stop-color="#6366F1"/>
+      <stop offset="1" stop-color="#F43F5E"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <g opacity="0.22" fill="#ffffff">
+    <rect x="860" y="120" width="50" height="150"/><rect x="920" y="70" width="60" height="200"/>
+    <rect x="990" y="150" width="45" height="120"/><rect x="1045" y="40" width="70" height="230"/>
+    <rect x="1125" y="110" width="40" height="160"/>
+  </g>
+  <g fill="#FDE68A" opacity="0.85">
+    <rect x="932" y="90" width="10" height="10"/><rect x="952" y="90" width="10" height="10"/>
+    <rect x="932" y="120" width="10" height="10"/><rect x="1062" y="62" width="10" height="10"/>
+    <rect x="1086" y="62" width="10" height="10"/><rect x="1062" y="92" width="10" height="10"/>
+    <rect x="1086" y="122" width="10" height="10"/>
+  </g>
+  <polyline points="60,235 150,210 240,222 330,170 420,190 510,130 600,150 690,95 780,118"
+            fill="none" stroke="url(#acc)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+  <text x="60" y="95" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="46" font-weight="700" fill="#FFFFFF">Smart Buildings</text>
+  <text x="60" y="145" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="46" font-weight="700" fill="#5EEAD4">Statistics Project</text>
+  <text x="62" y="272" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" fill="#E0E7FF">Task 2 · Distributions, joint models and descriptive statistics · Team 7 · SBEG209</text>
+</svg>
